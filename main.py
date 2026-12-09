@@ -12,6 +12,9 @@ from pathlib import Path
 class EntryBuilder:
     """Keeps the entry as word-by-word pieces and stitches them up."""
 
+    # Numbers stay separate pieces so the drop counts read clearly in the
+    # source; render() joins everything with single spaces, as written.
+
     PIECES = (
         "30ml",
         "perfumer's",
