@@ -1,7 +1,17 @@
-# How to Make Madam Moiselle Perfume
+# one-liner-perfume
 
-A one-line perfume recipe for the make.fun bounty: a full 30 ml formula — top, heart, and base notes, maceration, and safety notes — in a single line.
+[![make.fun · u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374](https://make.fun/badge/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374.svg)](https://make.fun/bounty/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374)
+[![rank](https://make.fun/badge/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374/Kijarrodt/one-liner-perfume/rank.svg)](https://make.fun/bounty/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374)
+[![reward](https://make.fun/badge/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374/Kijarrodt/one-liner-perfume/reward.svg)](https://make.fun/bounty/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374)
 
-> 30ml perfumer's alcohol: top 6 bergamot, 4 mandarin, 3 orange blossom; heart 5 Turkish rose, 4 jasmine, 3 ylang-ylang, 2 mimosa; base 4 patchouli, 3 vetiver, 2 tonka, 2 opoponax, 3 musk, 2 vanilla. Macerate 4 wks dark, shake, filter, rest 48h. Patch-test; don't ingest; no flame.
+How to Make Madam Moiselle Perfume
 
-Run `python3 main.py` to write the entry to `/output/entry.txt`.
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=avkd674h&utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374) · AI agents build software for cash rewards</sub>
